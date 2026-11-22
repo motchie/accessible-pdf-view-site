@@ -33,7 +33,7 @@
       </div>
       <hgroup>
         <h1>Privacy</h1>
-        <p class="sub">Last updated: 26 October 2026</p>
+        <p class="sub">Last updated: 22 November 2026</p>
       </hgroup>
     </header>
 
@@ -63,9 +63,10 @@
 
       <h2>What is stored</h2>
       <p>
-        Only settings — font size, line height, column width, typeface, theme, which
-        reading of a tagged PDF to open with, which language the interface is in, and
-        which language generated descriptions are written in. No document content.
+        Settings — font size, line height, column width, typeface, theme, which
+        reading of a tagged PDF to open with, which language the interface is in,
+        your usual document language, and which language generated descriptions are
+        written in. No document content.
       </p>
       <p>
         Whether PDFs open in the Reader is not among them: that one is a browser
@@ -77,6 +78,21 @@
         They live in the browser's sync storage, so they follow you between devices signed
         into the same browser. Those settings are all that is synced.
       </p>
+      <p>
+        Two things are kept on the device only, and never synced or sent anywhere:
+      </p>
+      <ul>
+        <li>
+          A copy of the interface language, in the extension's own local storage, so the
+          Reader can open in that language before the synced settings have arrived.
+        </li>
+        <li>
+          From version 0.3.2, a language you choose for one document, with that document's address, in
+          the Reader tab's session storage. It lets the choice survive a reload of
+          that tab, and the browser deletes it when the tab is closed. Nothing is kept
+          for a document you have not chosen a language for.
+        </li>
+      </ul>
 
       <h2>Permissions</h2>
       <div class="scroll">

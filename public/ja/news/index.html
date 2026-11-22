@@ -39,6 +39,32 @@
 
     <main id="main">
       <hgroup>
+        <h2>バージョン 0.3.2</h2>
+        <p class="sub"><time datetime="2026-11-22">2026 年 11 月 22 日</time>、Firefox アドオンと Chrome ウェブストアで公開</p>
+      </hgroup>
+      <p>文書を読む言語についての変更です。</p>
+      <ul>
+        <li>
+          <strong>文書の各部分に、その文書が宣言している言語を付けるようにしました。</strong>スクリーンリーダーが、その言語の音声で読めるようになります。日本語の文書で数字に英語が宣言されている場合など、文字と矛盾する宣言には従いません。
+        </li>
+        <li>
+          <strong>ツールバーの「文書の言語」で、文書ごとに言語を選べるようになりました。</strong>PDF が誤った言語を宣言している場合のためです。手元で測ったルーマニア語の公開 PDF では、構造タグ付きの 7 個のうち 6 個の宣言が誤っていました。
+        </li>
+        <li>
+          <strong>設定に「よく読む文書の言語」を加えました。</strong>既定は「自動」です。文書全体の宣言のほかに言語の手がかりがない PDF に当てます。
+        </li>
+        <li>
+          <strong>「文書情報」に、Reader が使っている言語と、その理由を表示します。</strong>
+        </li>
+        <li>
+          <strong>制御文字のところでコピーが途切れなくなりました。</strong>また、Firefox のライトテーマで「表示」の一覧が読めるようになりました。
+        </li>
+      </ul>
+      <p>
+        <a href="https://github.com/motchie/accessible-pdf-view/releases/tag/v0.3.2">0.3.2 のリリースノート（GitHub）</a>
+      </p>
+
+      <hgroup>
         <h2>バージョン 0.3.1</h2>
         <p class="sub"><time datetime="2026-11-15">2026 年 11 月 15 日</time>、Firefox アドオンと Chrome ウェブストアで公開</p>
       </hgroup>
